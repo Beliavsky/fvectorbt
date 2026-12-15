@@ -1,0 +1,22 @@
+name = "fvectorbt"
+version = "0.1.0"
+license = "Apache-2.0 WITH Commons-Clause"
+author = "fvectorbt contributors"
+description = "Backtesting and analysis of trading strategies on arrays in modern Fortran: a translation of vectorbt"
+keywords = ["finance", "backtesting", "trading", "indicators"]
+
+[build]
+auto-executables = false
+auto-tests = true
+auto-examples = true
+
+[library]
+source-dir = "src"
+
+[fortran]
+implicit-typing = false
+implicit-external = false
+source-form = "free"
+
+[dependencies]
+fffn = { path = "../fffn" }

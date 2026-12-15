@@ -1,0 +1,19 @@
+fvectorbt
+Copyright (c) 2026 fvectorbt contributors
+
+fvectorbt is a translation to Fortran of vectorbt
+(https://github.com/polakowo/vectorbt, commit 16eae937db92ce990db544af5ac9434b1b1f4226),
+Copyright (c) 2017-2026 Oleg Polakow, licensed under the Apache License 2.0 with the
+Commons Clause License Condition v1.0 (see LICENSE). As a derivative work it is
+distributed under the same license: the Commons Clause does not grant the right to
+Sell the Software.
+
+Changes from vectorbt: the Numba kernels of vectorbt.generic, indicators, signals,
+returns, records and portfolio, and the computations of the Portfolio class, were
+rewritten in Fortran 2008, with 1-based indices, typed parameters in place of
+broadcast pandas objects, and abstract types in place of Numba callbacks. Plotting,
+data download, messaging, the indicator factory and pandas accessors were not
+translated.
+
+fvectorbt depends on fffn (MIT License), a Fortran translation of ffn by Philippe
+Morissette.
